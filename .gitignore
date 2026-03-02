@@ -1,0 +1,16 @@
+# Environment & Secrets
+.env
+SECRETS.txt
+
+# Spotify auth cache
+.cache
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+*.exe
+build/
+dist/
